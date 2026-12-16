@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevPulse PWA</title>
+    <link rel="manifest" href="/manifest.webmanifest">
+    <meta name="theme-color" content="#1f1f1f">
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <header>
+        <h1>DevPulse</h1>
+        <div>
+            <span id="network-status" class="online">Онлайн</span>
+        </div>
+    </header>
+
+    <div style="margin-bottom: 20px;">
+        <button id="install-btn" class="btn btn-install">Установить приложение</button>
+        <button id="refresh-btn" class="btn btn-primary">Обновить данные</button>
+        <span id="sw-status" style="font-size: 0.8em; color: #666; margin-left: 10px;">SW: Не зарегистрирован</span>
+    </div>
+
+    <div class="section">
+        <h2>Новости (Network-First)</h2>
+        <div id="news-time" class="timestamp">Загрузка...</div>
+        <div id="news-list"></div>
+    </div>
+
+    <div class="section">
+        <h2>Советы (Stale-While-Revalidate)</h2>
+        <div id="tips-time" class="timestamp">Загрузка...</div>
+        <div id="tips-list"></div>
+    </div>
+
+    <script src="/app.js"></script>
+</body>
+</html>
